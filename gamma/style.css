@@ -1,0 +1,36 @@
+:root {
+  --bg: #080612;
+  --surface: rgba(255,255,255,0.03);
+  --border: rgba(255,255,255,0.08);
+  --text: rgba(255,255,255,0.92);
+  --text-dim: rgba(255,255,255,0.55);
+  --text-faint: rgba(255,255,255,0.32);
+  --accent: #8B5CF6;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", "DM Mono", Menlo, monospace;
+  line-height: 1.7;
+  padding: 64px 24px 120px;
+}
+.wrap { max-width: 640px; margin: 0 auto; }
+.eyebrow {
+  font-size: 12px; letter-spacing: 4px; color: var(--accent);
+  text-transform: uppercase; margin-bottom: 16px;
+}
+h1 { font-size: 30px; font-weight: 300; letter-spacing: 1px; margin-bottom: 8px; }
+.meta { font-size: 13px; color: var(--text-faint); margin-bottom: 48px; }
+h3 {
+  font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--text-dim); margin-top: 40px; margin-bottom: 12px; font-weight: 500;
+}
+p { font-size: 15px; color: rgba(255,255,255,0.78); }
+a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(139,92,246,0.35); }
+a:hover { border-bottom-color: var(--accent); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 28px 32px; margin-top: 8px;
+}
+.back { display: inline-block; margin-top: 56px; font-size: 12px; letter-spacing: 2px; color: var(--text-faint); }
